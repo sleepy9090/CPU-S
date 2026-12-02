@@ -34,6 +34,9 @@
             this.labelEDX0_31Reserved = new System.Windows.Forms.Label();
             this.textBoxEDX0_31Reserved = new System.Windows.Forms.TextBox();
             this.groupBoxECX = new System.Windows.Forms.GroupBox();
+            this.checkBoxTriggerDrMatch = new System.Windows.Forms.CheckBox();
+            this.checkBoxTriggerPause = new System.Windows.Forms.CheckBox();
+            this.checkBoxEnIcnt = new System.Windows.Forms.CheckBox();
             this.labelReservedECX16_31 = new System.Windows.Forms.Label();
             this.textBoxReservedECX16_31 = new System.Windows.Forms.TextBox();
             this.labelReservedECX11_14 = new System.Windows.Forms.Label();
@@ -71,9 +74,6 @@
             this.labelEAX14ECX1EBX = new System.Windows.Forms.Label();
             this.labelEAX14ECX1ECX = new System.Windows.Forms.Label();
             this.labelEAX14ECX1EDX = new System.Windows.Forms.Label();
-            this.checkBoxEnIcnt = new System.Windows.Forms.CheckBox();
-            this.checkBoxTriggerPause = new System.Windows.Forms.CheckBox();
-            this.checkBoxTriggerDrMatch = new System.Windows.Forms.CheckBox();
             this.groupBoxEAX00000014ECX1.SuspendLayout();
             this.groupBoxEDX.SuspendLayout();
             this.groupBoxECX.SuspendLayout();
@@ -94,7 +94,7 @@
             this.groupBoxEAX00000014ECX1.Size = new System.Drawing.Size(980, 672);
             this.groupBoxEAX00000014ECX1.TabIndex = 4;
             this.groupBoxEAX00000014ECX1.TabStop = false;
-            this.groupBoxEAX00000014ECX1.Text = "EAX=0x00000014 ECX=0x1..N";
+            this.groupBoxEAX00000014ECX1.Text = "EAX=0x00000014, ECX=0x00000001..N";
             // 
             // groupBoxEDX
             // 
@@ -144,6 +144,36 @@
             this.groupBoxECX.TabIndex = 43;
             this.groupBoxECX.TabStop = false;
             this.groupBoxECX.Text = "ECX";
+            // 
+            // checkBoxTriggerDrMatch
+            // 
+            this.checkBoxTriggerDrMatch.AutoSize = true;
+            this.checkBoxTriggerDrMatch.Location = new System.Drawing.Point(9, 168);
+            this.checkBoxTriggerDrMatch.Name = "checkBoxTriggerDrMatch";
+            this.checkBoxTriggerDrMatch.Size = new System.Drawing.Size(331, 17);
+            this.checkBoxTriggerDrMatch.TabIndex = 46;
+            this.checkBoxTriggerDrMatch.Text = "TRIGGER_DR_MATCH - Trigger input DR match supported [15]";
+            this.checkBoxTriggerDrMatch.UseVisualStyleBackColor = true;
+            // 
+            // checkBoxTriggerPause
+            // 
+            this.checkBoxTriggerPause.AutoSize = true;
+            this.checkBoxTriggerPause.Location = new System.Drawing.Point(9, 42);
+            this.checkBoxTriggerPause.Name = "checkBoxTriggerPause";
+            this.checkBoxTriggerPause.Size = new System.Drawing.Size(454, 17);
+            this.checkBoxTriggerPause.TabIndex = 46;
+            this.checkBoxTriggerPause.Text = "TRIGGER_PAUSE - Trigger actions TRACE_PAUSE and TRACE_RESUME supported [1]";
+            this.checkBoxTriggerPause.UseVisualStyleBackColor = true;
+            // 
+            // checkBoxEnIcnt
+            // 
+            this.checkBoxEnIcnt.AutoSize = true;
+            this.checkBoxEnIcnt.Location = new System.Drawing.Point(9, 19);
+            this.checkBoxEnIcnt.Name = "checkBoxEnIcnt";
+            this.checkBoxEnIcnt.Size = new System.Drawing.Size(261, 17);
+            this.checkBoxEnIcnt.TabIndex = 46;
+            this.checkBoxEnIcnt.Text = "EN_ICNT - Trigger Action EN_ICNT supported [0]";
+            this.checkBoxEnIcnt.UseVisualStyleBackColor = true;
             // 
             // labelReservedECX16_31
             // 
@@ -468,36 +498,6 @@
             this.labelEAX14ECX1EDX.TabIndex = 9;
             this.labelEAX14ECX1EDX.Text = "EDX:";
             // 
-            // checkBoxEnIcnt
-            // 
-            this.checkBoxEnIcnt.AutoSize = true;
-            this.checkBoxEnIcnt.Location = new System.Drawing.Point(9, 19);
-            this.checkBoxEnIcnt.Name = "checkBoxEnIcnt";
-            this.checkBoxEnIcnt.Size = new System.Drawing.Size(261, 17);
-            this.checkBoxEnIcnt.TabIndex = 46;
-            this.checkBoxEnIcnt.Text = "EN_ICNT - Trigger Action EN_ICNT supported [0]";
-            this.checkBoxEnIcnt.UseVisualStyleBackColor = true;
-            // 
-            // checkBoxTriggerPause
-            // 
-            this.checkBoxTriggerPause.AutoSize = true;
-            this.checkBoxTriggerPause.Location = new System.Drawing.Point(9, 42);
-            this.checkBoxTriggerPause.Name = "checkBoxTriggerPause";
-            this.checkBoxTriggerPause.Size = new System.Drawing.Size(454, 17);
-            this.checkBoxTriggerPause.TabIndex = 46;
-            this.checkBoxTriggerPause.Text = "TRIGGER_PAUSE - Trigger actions TRACE_PAUSE and TRACE_RESUME supported [1]";
-            this.checkBoxTriggerPause.UseVisualStyleBackColor = true;
-            // 
-            // checkBoxTriggerDrMatch
-            // 
-            this.checkBoxTriggerDrMatch.AutoSize = true;
-            this.checkBoxTriggerDrMatch.Location = new System.Drawing.Point(9, 168);
-            this.checkBoxTriggerDrMatch.Name = "checkBoxTriggerDrMatch";
-            this.checkBoxTriggerDrMatch.Size = new System.Drawing.Size(331, 17);
-            this.checkBoxTriggerDrMatch.TabIndex = 46;
-            this.checkBoxTriggerDrMatch.Text = "TRIGGER_DR_MATCH - Trigger input DR match supported [15]";
-            this.checkBoxTriggerDrMatch.UseVisualStyleBackColor = true;
-            // 
             // EAX00000014ECXN
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -508,8 +508,8 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.Name = "EAX00000014ECXN";
-            this.Text = "EAX=0x00000014, ECX=0x1..N: Processor Trace packet generation information in EAX," +
-    " EBX, and ECX - Details";
+            this.Text = "EAX=0x00000014, ECX=0x00000001..N: Processor Trace packet generation information " +
+    "in EAX, EBX, and ECX - Details";
             this.groupBoxEAX00000014ECX1.ResumeLayout(false);
             this.groupBoxEDX.ResumeLayout(false);
             this.groupBoxEDX.PerformLayout();

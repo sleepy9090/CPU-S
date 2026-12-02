@@ -131,7 +131,7 @@
             this.groupBoxEAX14ECX0.Size = new System.Drawing.Size(980, 701);
             this.groupBoxEAX14ECX0.TabIndex = 3;
             this.groupBoxEAX14ECX0.TabStop = false;
-            this.groupBoxEAX14ECX0.Text = "EAX=0x00000014";
+            this.groupBoxEAX14ECX0.Text = "EAX=0x00000014, ECX=0x00000000";
             // 
             // groupBoxEDX
             // 
@@ -1006,8 +1006,8 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.Name = "EAX00000014";
-            this.Text = "EAX=0x00000014, ECX=0x0: Processor Trace feature bits in EBX and ECX / Processor " +
-    "Trace (PT) Capability Enumeration - Capabilities";
+            this.Text = "EAX=0x00000014, ECX=0x00000000: Processor Trace feature bits in EBX and ECX / Pro" +
+    "cessor Trace (PT) Capability Enumeration - Capabilities";
             this.groupBoxEAX14ECX0.ResumeLayout(false);
             this.groupBoxEDX.ResumeLayout(false);
             this.groupBoxEDX.PerformLayout();

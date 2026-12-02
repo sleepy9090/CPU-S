@@ -1532,24 +1532,6 @@ namespace CPU_S
 
         }
 
-        private void eAX0x0000000DXSAVEFeaturesAndStateComponentsSub1ToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            EAX0000000DECX1 eAX0000000DECX1 = new EAX0000000DECX1();
-            eAX0000000DECX1.ShowDialog();
-        }
-
-        private void eAX0x0000000DXSAVEFeaturesAndStateComponentsSub2ToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            EAX0000000DECXN eAX0000000DECXN = new EAX0000000DECXN(2);
-            eAX0000000DECXN.ShowDialog();
-        }
-
-        private void eAX0x00000010_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            EAX00000010 eAX00000010 = new EAX00000010();
-            eAX00000010.ShowDialog();
-        }
-
         private void eAX0x0000001ACoreModelInformationToolStripMenuItem_Click(object sender, EventArgs e)
         {
             EAX0000001A eAX0000001A = new EAX0000001A();
@@ -1862,36 +1844,6 @@ namespace CPU_S
             eAX0000001BECX1.ShowDialog();
         }
 
-        private void eAX0x00000010ECX1_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            EAX00000010ECX1 eAX00000010ECX1 = new EAX00000010ECX1();
-            eAX00000010ECX1.ShowDialog();
-        }
-
-        private void eAX0x00000010ECX2_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            EAX00000010ECX2 eAX00000010ECX2 = new EAX00000010ECX2();
-            eAX00000010ECX2.ShowDialog();
-        }
-
-        private void eAX0x00000010ECX3_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            EAX00000010ECX3 eAX00000010ECX3 = new EAX00000010ECX3();
-            eAX00000010ECX3.ShowDialog();
-        }
-
-        private void eAX0x00000010ECX5_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            EAX00000010ECX5 eAX00000010ECX5 = new EAX00000010ECX5();
-            eAX00000010ECX5.ShowDialog();
-        }
-
-        private void eAX0x00000010ECX6_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            EAX00000010ECX6 eAX00000010ECX6 = new EAX00000010ECX6();
-            eAX00000010ECX6.ShowDialog();
-        }
-
         private void eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
         {
             EAX00000017ECX1 eAX00000017ECX1 = new EAX00000017ECX1();
@@ -1938,6 +1890,78 @@ namespace CPU_S
         {
             EAX00000023ECX5 eAX00000023ECX5 = new EAX00000023ECX5();
             eAX00000023ECX5.ShowDialog();
+        }
+
+        private void eAX0x00000007ECX0x0ExtendedFeaturesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX00000007 eAX00000007 = new EAX00000007();
+            eAX00000007.ShowDialog();
+        }
+
+        private void eAX0x00000007ECX0x1ExtendedFeaturesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX00000007ECX1 eAX00000007ECX1 = new EAX00000007ECX1();
+            eAX00000007ECX1.ShowDialog();
+        }
+
+        private void eAX0x00000007ECX0x2ExtendedFeaturesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX00000007ECX2 eAX00000007ECX2 = new EAX00000007ECX2();
+            eAX00000007ECX2.ShowDialog();
+        }
+
+        private void eAX0x0000000DXSAVEFeaturesAndStateComponentsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX0000000D eAX0000000D = new EAX0000000D();
+            eAX0000000D.ShowDialog();
+        }
+
+        private void eAX0x0000000DXSAVEFeaturesAndStateComponentsSub1ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX0000000DECX1 eAX0000000DECX1 = new EAX0000000DECX1();
+            eAX0000000DECX1.ShowDialog();
+        }
+
+        private void eAX0x0000000DXSAVEFeaturesAndStateComponentsSub2ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX0000000DECXN eAX0000000DECXN = new EAX0000000DECXN(2);
+            eAX0000000DECXN.ShowDialog();
+        }
+
+        private void eAX0x00000010ECX0_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX00000010 eAX00000010ECX0 = new EAX00000010();
+            eAX00000010ECX0.ShowDialog();
+        }
+
+        private void eAX0x00000010ECX1_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX00000010ECX1 eAX00000010ECX1 = new EAX00000010ECX1();
+            eAX00000010ECX1.ShowDialog();
+        }
+
+        private void eAX0x00000010ECX2_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX00000010ECX2 eAX00000010ECX2 = new EAX00000010ECX2();
+            eAX00000010ECX2.ShowDialog();
+        }
+
+        private void eAX0x00000010ECX3_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX00000010ECX3 eAX00000010ECX3 = new EAX00000010ECX3();
+            eAX00000010ECX3.ShowDialog();
+        }
+
+        private void eAX0x00000010ECX5_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX00000010ECX5 eAX00000010ECX5 = new EAX00000010ECX5();
+            eAX00000010ECX5.ShowDialog();
+        }
+
+        private void eAX0x00000010ECX6_RDTAQoSAllocationEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX00000010ECX6 eAX00000010ECX6 = new EAX00000010ECX6();
+            eAX00000010ECX6.ShowDialog();
         }
     }
 }
