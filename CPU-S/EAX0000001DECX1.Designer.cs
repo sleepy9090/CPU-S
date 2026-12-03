@@ -30,6 +30,9 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(EAX0000001DECX1));
             this.groupBoxEAX0000001D = new System.Windows.Forms.GroupBox();
+            this.groupBoxEDX = new System.Windows.Forms.GroupBox();
+            this.labelEDXReserved = new System.Windows.Forms.Label();
+            this.textBoxEDXReserved = new System.Windows.Forms.TextBox();
             this.groupBoxECX = new System.Windows.Forms.GroupBox();
             this.labelECX16_31_Reserved = new System.Windows.Forms.Label();
             this.textBoxECX16_31_Reserved = new System.Windows.Forms.TextBox();
@@ -54,15 +57,12 @@
             this.labelEAX1DEBX = new System.Windows.Forms.Label();
             this.labelEAX1DECX = new System.Windows.Forms.Label();
             this.labelEAX1DEDX = new System.Windows.Forms.Label();
-            this.groupBoxEDX = new System.Windows.Forms.GroupBox();
-            this.textBoxEDXReserved = new System.Windows.Forms.TextBox();
-            this.labelEDXReserved = new System.Windows.Forms.Label();
             this.groupBoxEAX0000001D.SuspendLayout();
+            this.groupBoxEDX.SuspendLayout();
             this.groupBoxECX.SuspendLayout();
             this.groupBoxEBX.SuspendLayout();
             this.groupBoxEAX.SuspendLayout();
             this.groupBoxAll.SuspendLayout();
-            this.groupBoxEDX.SuspendLayout();
             this.SuspendLayout();
             // 
             // groupBoxEAX0000001D
@@ -77,7 +77,34 @@
             this.groupBoxEAX0000001D.Size = new System.Drawing.Size(572, 482);
             this.groupBoxEAX0000001D.TabIndex = 8;
             this.groupBoxEAX0000001D.TabStop = false;
-            this.groupBoxEAX0000001D.Text = "EAX=0x0000001D";
+            this.groupBoxEAX0000001D.Text = "EAX=0x0000001D, ECX=0x00000001";
+            // 
+            // groupBoxEDX
+            // 
+            this.groupBoxEDX.Controls.Add(this.labelEDXReserved);
+            this.groupBoxEDX.Controls.Add(this.textBoxEDXReserved);
+            this.groupBoxEDX.Location = new System.Drawing.Point(6, 415);
+            this.groupBoxEDX.Name = "groupBoxEDX";
+            this.groupBoxEDX.Size = new System.Drawing.Size(554, 52);
+            this.groupBoxEDX.TabIndex = 44;
+            this.groupBoxEDX.TabStop = false;
+            this.groupBoxEDX.Text = "EDX";
+            // 
+            // labelEDXReserved
+            // 
+            this.labelEDXReserved.AutoSize = true;
+            this.labelEDXReserved.Location = new System.Drawing.Point(6, 22);
+            this.labelEDXReserved.Name = "labelEDXReserved";
+            this.labelEDXReserved.Size = new System.Drawing.Size(86, 13);
+            this.labelEDXReserved.TabIndex = 1;
+            this.labelEDXReserved.Text = "Reserved [0-31]:";
+            // 
+            // textBoxEDXReserved
+            // 
+            this.textBoxEDXReserved.Location = new System.Drawing.Point(448, 19);
+            this.textBoxEDXReserved.Name = "textBoxEDXReserved";
+            this.textBoxEDXReserved.Size = new System.Drawing.Size(100, 20);
+            this.textBoxEDXReserved.TabIndex = 0;
             // 
             // groupBoxECX
             // 
@@ -295,33 +322,6 @@
             this.labelEAX1DEDX.TabIndex = 9;
             this.labelEAX1DEDX.Text = "EDX:";
             // 
-            // groupBoxEDX
-            // 
-            this.groupBoxEDX.Controls.Add(this.labelEDXReserved);
-            this.groupBoxEDX.Controls.Add(this.textBoxEDXReserved);
-            this.groupBoxEDX.Location = new System.Drawing.Point(6, 415);
-            this.groupBoxEDX.Name = "groupBoxEDX";
-            this.groupBoxEDX.Size = new System.Drawing.Size(554, 52);
-            this.groupBoxEDX.TabIndex = 44;
-            this.groupBoxEDX.TabStop = false;
-            this.groupBoxEDX.Text = "EDX";
-            // 
-            // textBoxEDXReserved
-            // 
-            this.textBoxEDXReserved.Location = new System.Drawing.Point(448, 19);
-            this.textBoxEDXReserved.Name = "textBoxEDXReserved";
-            this.textBoxEDXReserved.Size = new System.Drawing.Size(100, 20);
-            this.textBoxEDXReserved.TabIndex = 0;
-            // 
-            // labelEDXReserved
-            // 
-            this.labelEDXReserved.AutoSize = true;
-            this.labelEDXReserved.Location = new System.Drawing.Point(6, 22);
-            this.labelEDXReserved.Name = "labelEDXReserved";
-            this.labelEDXReserved.Size = new System.Drawing.Size(86, 13);
-            this.labelEDXReserved.TabIndex = 1;
-            this.labelEDXReserved.Text = "Reserved [0-31]:";
-            // 
             // EAX0000001DECX1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -332,8 +332,10 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.Name = "EAX0000001DECX1";
-            this.Text = "EAX=0x0000001D: Intel AMX Tile Information - ECX=0x1=(palette 1)";
+            this.Text = "EAX=0x0000001D, ECX=0x00000001: Intel AMX Tile Information - (palette 1)";
             this.groupBoxEAX0000001D.ResumeLayout(false);
+            this.groupBoxEDX.ResumeLayout(false);
+            this.groupBoxEDX.PerformLayout();
             this.groupBoxECX.ResumeLayout(false);
             this.groupBoxECX.PerformLayout();
             this.groupBoxEBX.ResumeLayout(false);
@@ -342,8 +344,6 @@
             this.groupBoxEAX.PerformLayout();
             this.groupBoxAll.ResumeLayout(false);
             this.groupBoxAll.PerformLayout();
-            this.groupBoxEDX.ResumeLayout(false);
-            this.groupBoxEDX.PerformLayout();
             this.ResumeLayout(false);
 
         }
