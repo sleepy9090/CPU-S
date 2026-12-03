@@ -1963,5 +1963,23 @@ namespace CPU_S
             EAX00000010ECX6 eAX00000010ECX6 = new EAX00000010ECX6();
             eAX00000010ECX6.ShowDialog();
         }
+
+        private void eAX0x0000001DEAX0x00000001IntelAMXTileInformationpallett1ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX0000001DECX1 eAX0000001DECX1 = new EAX0000001DECX1();
+            eAX0000001DECX1.ShowDialog();
+        }
+
+        private void eAX0x0000001DEAX0x00000002IntelAMXTileInformationpalett2ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX0000001DECX2 eAX0000001DECX2 = new EAX0000001DECX2();
+            eAX0000001DECX2.ShowDialog();
+        }
+
+        private void eAX0x00000027ECX0x00000001nAsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            EAX00000027ECXN eAX00000027ECXN = new EAX00000027ECXN(1);
+            eAX00000027ECXN.ShowDialog();
+        }
     }
 }

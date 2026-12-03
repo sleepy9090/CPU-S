@@ -266,6 +266,8 @@
             this.eAX0x0000000DXSAVEFeaturesAndStateComponentsSub1ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x0000000DXSAVEFeaturesAndStateComponentsSub2ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x0000000F_RDTMQoSMonitoringEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000010_RDTAQoSAllocationEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000010ECX0_RDTAQoSAllocationEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000010ECX1_RDTAQoSAllocationEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -273,18 +275,41 @@
             this.eAX0x00000010ECX3_RDTAQoSAllocationEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000010ECX5_RDTAQoSAllocationEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000010ECX6_RDTAQoSAllocationEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000012SGXResourcesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000012SGXSECSToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000012SGXEPCToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000014ProcessorTraceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000015TSCAndCoreCrystalFrequencyInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000016ProcessorAndBusSpecificationFrequenciesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000018TLBHierarchyAndTopologyToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000019IntelKeyLockerFeaturesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x0000001ACoreModelInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x0000001BPCONFIGInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x0000001CLBRInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x0000001DIntelAMXTileInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x0000001EIntelAMXTileMultiplierTMULInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x0000001FTopologyEnumerationInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000020HRESETInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000021ReservedForTDXEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000027AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000024AVX10ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000028AsymmetricRDTAQoSAllocationEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.eAX0x00000029APXInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.prankLeavesRisemP60x00005A488_0x00005A4FToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -365,33 +390,13 @@
             this.eAX0xC0000006ZhaoxinProcessorInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.helpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000012SGXResourcesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000012SGXSECSToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000012SGXEPCToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000014ProcessorTraceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x0000001BPCONFIGInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000024AVX10ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x0000001DIntelAMXTileInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x0000001DEAX0x00000000IntelAMXTileInformationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x0000001DEAX0x00000001IntelAMXTileInformationpallett1ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x0000001DEAX0x00000002IntelAMXTileInformationpalett2ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000027EAX0AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.eAX0x00000027ECX0x00000001nAsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tabControlCPUS.SuspendLayout();
             this.tabPageCPUMain.SuspendLayout();
             this.groupBoxCPU.SuspendLayout();
@@ -2694,7 +2699,7 @@
             this.eAX0x00000021ReservedForTDXEnumerationToolStripMenuItem,
             this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem,
             this.eAX0x00000024AVX10ToolStripMenuItem,
-            this.eAX0x00000027AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem,
+            this.toolStripMenuItem1,
             this.eAX0x00000028AsymmetricRDTAQoSAllocationEnumerationToolStripMenuItem,
             this.eAX0x00000029APXInformationToolStripMenuItem});
             this.standardLeaves0x00000000_0x00000037ToolStripMenuItem.Name = "standardLeaves0x00000000_0x00000037ToolStripMenuItem";
@@ -2845,6 +2850,22 @@
             this.eAX0x0000000F_RDTMQoSMonitoringEnumerationToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
             this.eAX0x0000000F_RDTMQoSMonitoringEnumerationToolStripMenuItem.Text = "EAX=0x0000000F: RDT-M (QoS monitoring) enumeration";
             // 
+            // eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem
+            // 
+            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem.Name = "eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem";
+            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem.Size = new System.Drawing.Size(668, 22);
+            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem.Text = "EAX=0x0000000F, ECX=0x00000000: RDT-M (QoS monitoring) enumeration, ECX=0x0000000" +
+    "0 - resources: 0=main";
+            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem_Click);
+            // 
+            // eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem
+            // 
+            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem.Name = "eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem";
+            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem.Size = new System.Drawing.Size(668, 22);
+            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem.Text = "EAX=0x0000000F, ECX=0x00000001..n: RDT-M (QoS monitoring) enumeration, ECX=0x0000" +
+    "0001..n - 1=L3";
+            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem_Click);
+            // 
             // eAX0x00000010_RDTAQoSAllocationEnumerationToolStripMenuItem
             // 
             this.eAX0x00000010_RDTAQoSAllocationEnumerationToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -2900,6 +2921,62 @@
             this.eAX0x00000010ECX6_RDTAQoSAllocationEnumerationToolStripMenuItem.Text = "EAX=0x00000010, ECX=0x00000006: RDT-A (QoS allocation) enumeration, (6 = RP)";
             this.eAX0x00000010ECX6_RDTAQoSAllocationEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000010ECX6_RDTAQoSAllocationEnumerationToolStripMenuItem_Click);
             // 
+            // eAX0x00000012SGXResourcesToolStripMenuItem
+            // 
+            this.eAX0x00000012SGXResourcesToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem,
+            this.eAX0x00000012SGXSECSToolStripMenuItem,
+            this.eAX0x00000012SGXEPCToolStripMenuItem});
+            this.eAX0x00000012SGXResourcesToolStripMenuItem.Name = "eAX0x00000012SGXResourcesToolStripMenuItem";
+            this.eAX0x00000012SGXResourcesToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
+            this.eAX0x00000012SGXResourcesToolStripMenuItem.Text = "EAX=0x00000012: SGX Resources";
+            // 
+            // eAX0x00000012SGXCapabilitiesToolStripMenuItem
+            // 
+            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem.Name = "eAX0x00000012SGXCapabilitiesToolStripMenuItem";
+            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem.Size = new System.Drawing.Size(423, 22);
+            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem.Text = "EAX=0x00000012, ECX=0x00000000: SGX Resources (0=capabilities)";
+            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem.Click += new System.EventHandler(this.eAX0x12SGXCapabilitiesToolStripMenuItem_Click);
+            // 
+            // eAX0x00000012SGXSECSToolStripMenuItem
+            // 
+            this.eAX0x00000012SGXSECSToolStripMenuItem.Name = "eAX0x00000012SGXSECSToolStripMenuItem";
+            this.eAX0x00000012SGXSECSToolStripMenuItem.Size = new System.Drawing.Size(423, 22);
+            this.eAX0x00000012SGXSECSToolStripMenuItem.Text = "EAX=0x00000012, ECX=0x00000001: SGX Resources (1=SECS)";
+            this.eAX0x00000012SGXSECSToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000012SGXSECSToolStripMenuItem_Click);
+            // 
+            // eAX0x00000012SGXEPCToolStripMenuItem
+            // 
+            this.eAX0x00000012SGXEPCToolStripMenuItem.Name = "eAX0x00000012SGXEPCToolStripMenuItem";
+            this.eAX0x00000012SGXEPCToolStripMenuItem.Size = new System.Drawing.Size(423, 22);
+            this.eAX0x00000012SGXEPCToolStripMenuItem.Text = "EAX=0x00000012, ECX=0x00000002..n: SGX Resources (2...n=EPC)";
+            this.eAX0x00000012SGXEPCToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000012SGXEPCToolStripMenuItem_Click);
+            // 
+            // eAX0x00000014ProcessorTraceToolStripMenuItem
+            // 
+            this.eAX0x00000014ProcessorTraceToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem,
+            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem});
+            this.eAX0x00000014ProcessorTraceToolStripMenuItem.Name = "eAX0x00000014ProcessorTraceToolStripMenuItem";
+            this.eAX0x00000014ProcessorTraceToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
+            this.eAX0x00000014ProcessorTraceToolStripMenuItem.Text = "EAX=0x00000014: Processor Trace";
+            // 
+            // eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem
+            // 
+            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem.Name = "eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem";
+            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem.Size = new System.Drawing.Size(631, 22);
+            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem.Text = "EAX=0x00000014, ECX=0x00000000: Processor Trace feature bits in EBX and ECX";
+            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem.Click += new System.EventHandler(this.eAX0x14ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem_Click);
+            // 
+            // eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem
+            // 
+            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem.Name = "eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStr" +
+    "ipMenuItem";
+            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem.Size = new System.Drawing.Size(631, 22);
+            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem.Text = "EAX=0x00000014, ECX=0x00000001..n: Processor Trace packet generation information " +
+    "in EAX, EBX and ECX";
+            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem.Click += new System.EventHandler(this.eAX0x14ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem_Click);
+            // 
             // eAX0x00000015TSCAndCoreCrystalFrequencyInformationToolStripMenuItem
             // 
             this.eAX0x00000015TSCAndCoreCrystalFrequencyInformationToolStripMenuItem.Name = "eAX0x00000015TSCAndCoreCrystalFrequencyInformationToolStripMenuItem";
@@ -2913,6 +2990,48 @@
             this.eAX0x00000016ProcessorAndBusSpecificationFrequenciesToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
             this.eAX0x00000016ProcessorAndBusSpecificationFrequenciesToolStripMenuItem.Text = "EAX=0x00000016: Processor and Bus specification frequencies";
             this.eAX0x00000016ProcessorAndBusSpecificationFrequenciesToolStripMenuItem.Click += new System.EventHandler(this.eAX0x16ProcessorAndBusSpecificationFrequenciesToolStripMenuItem_Click);
+            // 
+            // eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem
+            // 
+            this.eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem,
+            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem,
+            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem,
+            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem});
+            this.eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem.Name = "eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem";
+            this.eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
+            this.eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem.Text = "EAX=0x00000017: SoC Vendor Attribute Enumeration";
+            // 
+            // eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem
+            // 
+            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem.Name = "eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem";
+            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem.Size = new System.Drawing.Size(531, 22);
+            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem.Text = "EAX=0x00000017, ECX=0x00000000: SoC Vendor Attribute Enumeration - (main)";
+            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x17SoCVendorAttributeEnumerationToolStripMenuItem_Click);
+            // 
+            // eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem
+            // 
+            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem.Name = "eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem";
+            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem.Size = new System.Drawing.Size(531, 22);
+            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem.Text = "EAX=0x00000017, ECX=0x00000001: SoC Vendor Attribute Enumeration - (output 1 of 3" +
+    ")";
+            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem_Click);
+            // 
+            // eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem
+            // 
+            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem.Name = "eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem";
+            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem.Size = new System.Drawing.Size(531, 22);
+            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem.Text = "EAX=0x00000017, ECX=0x00000002: SoC Vendor Attribute Enumeration - (output 2 of 3" +
+    ")";
+            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem_Click);
+            // 
+            // eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem
+            // 
+            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem.Name = "eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem";
+            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem.Size = new System.Drawing.Size(531, 22);
+            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem.Text = "EAX=0x00000017, ECX=0x00000003: SoC Vendor Attribute Enumeration - (output 3 of 3" +
+    ")";
+            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem_Click);
             // 
             // eAX0x00000018TLBHierarchyAndTopologyToolStripMenuItem
             // 
@@ -2935,19 +3054,35 @@
             this.eAX0x0000001ACoreModelInformationToolStripMenuItem.Text = "EAX=0x0000001A: Core Model Information";
             this.eAX0x0000001ACoreModelInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000001ACoreModelInformationToolStripMenuItem_Click);
             // 
+            // eAX0x0000001BPCONFIGInformationToolStripMenuItem
+            // 
+            this.eAX0x0000001BPCONFIGInformationToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem,
+            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem});
+            this.eAX0x0000001BPCONFIGInformationToolStripMenuItem.Name = "eAX0x0000001BPCONFIGInformationToolStripMenuItem";
+            this.eAX0x0000001BPCONFIGInformationToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
+            this.eAX0x0000001BPCONFIGInformationToolStripMenuItem.Text = "EAX=0x0000001B: PCONFIG Information";
+            // 
+            // eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem
+            // 
+            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem.Name = "eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem";
+            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem.Size = new System.Drawing.Size(437, 22);
+            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem.Text = "EAX=0x0000001B, ECX=0x00000000: PCONFIG Information";
+            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000001BPCONFIGInformationToolStripMenuItem_Click);
+            // 
+            // eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem
+            // 
+            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem.Name = "eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem";
+            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem.Size = new System.Drawing.Size(437, 22);
+            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem.Text = "EAX=0x0000001B, ECX=0x00000001: PCONFIG Information - Target ID";
+            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000001BPCONFIGTargetIdInformationToolStripMenuItem_Click);
+            // 
             // eAX0x0000001CLBRInformationToolStripMenuItem
             // 
             this.eAX0x0000001CLBRInformationToolStripMenuItem.Name = "eAX0x0000001CLBRInformationToolStripMenuItem";
             this.eAX0x0000001CLBRInformationToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
             this.eAX0x0000001CLBRInformationToolStripMenuItem.Text = "EAX=0x0000001C: LBR Information";
             this.eAX0x0000001CLBRInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000001CLBRInformationToolStripMenuItem_Click);
-            // 
-            // eAX0x0000001DIntelAMXTileInformationToolStripMenuItem
-            // 
-            this.eAX0x0000001DIntelAMXTileInformationToolStripMenuItem.Name = "eAX0x0000001DIntelAMXTileInformationToolStripMenuItem";
-            this.eAX0x0000001DIntelAMXTileInformationToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
-            this.eAX0x0000001DIntelAMXTileInformationToolStripMenuItem.Text = "EAX=0x0000001D: Intel AMX Tile Information";
-            this.eAX0x0000001DIntelAMXTileInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x1DIntelAMXTileInformationToolStripMenuItem_Click);
             // 
             // eAX0x0000001EIntelAMXTileMultiplierTMULInformationToolStripMenuItem
             // 
@@ -2977,12 +3112,89 @@
             this.eAX0x00000021ReservedForTDXEnumerationToolStripMenuItem.Text = "EAX=0x00000021: Reserved for TDX enumeration";
             this.eAX0x00000021ReservedForTDXEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x21ReservedForTDXEnumerationToolStripMenuItem_Click);
             // 
-            // eAX0x00000027AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem
+            // eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem
             // 
-            this.eAX0x00000027AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Name = "eAX0x00000027AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem";
-            this.eAX0x00000027AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
-            this.eAX0x00000027AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Text = "EAX=0x00000027: Asymmetric RDT-M (QoS monitoring) enumeration";
-            this.eAX0x00000027AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000027AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem_Click);
+            this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem,
+            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem,
+            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem,
+            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem,
+            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem,
+            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem});
+            this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
+            this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
+            this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023: Architectural perf mon extended information";
+            // 
+            // eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem
+            // 
+            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
+            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
+            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000000: Architectural perf mon extended information - (su" +
+    "b 0)";
+            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
+            // 
+            // eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem
+            // 
+            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
+            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
+            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000001: Architectural perf mon extended information - (su" +
+    "b 1)";
+            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
+            // 
+            // eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem
+            // 
+            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
+            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
+            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000002: Architectural perf mon extended information - (su" +
+    "b 2)";
+            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
+            // 
+            // eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem
+            // 
+            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
+            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
+            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000003: Architectural perf mon extended information - (su" +
+    "b 3)";
+            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
+            // 
+            // eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem
+            // 
+            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
+            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
+            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000004: Architectural perf mon extended information - (su" +
+    "b 4)";
+            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
+            // 
+            // eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem
+            // 
+            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
+            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
+            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000005: Architectural perf mon extended information - (su" +
+    "b 5)";
+            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
+            // 
+            // eAX0x00000024AVX10ToolStripMenuItem
+            // 
+            this.eAX0x00000024AVX10ToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem,
+            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem});
+            this.eAX0x00000024AVX10ToolStripMenuItem.Name = "eAX0x00000024AVX10ToolStripMenuItem";
+            this.eAX0x00000024AVX10ToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
+            this.eAX0x00000024AVX10ToolStripMenuItem.Text = "EAX=0x00000024: AVX10";
+            // 
+            // eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem
+            // 
+            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem.Name = "eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem";
+            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem.Size = new System.Drawing.Size(412, 22);
+            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem.Text = "EAX=0x00000024, ECX=0x00000000: AVX10 Converged Vector ISA";
+            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem.Click += new System.EventHandler(this.eAX0x24ECX0x0AVX10ConvergedVectorISAToolStripMenuItem_Click);
+            // 
+            // eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem
+            // 
+            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem.Name = "eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem";
+            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem.Size = new System.Drawing.Size(412, 22);
+            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem.Text = "EAX=0x00000024, ECX=0x00000001..n: Discrete AVX10 Features";
+            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem.Click += new System.EventHandler(this.eAX0x24ECX0xNDiscreteAVX10FeaturesToolStripMenuItem_Click);
             // 
             // eAX0x00000028AsymmetricRDTAQoSAllocationEnumerationToolStripMenuItem
             // 
@@ -3627,226 +3839,62 @@
             this.aboutToolStripMenuItem.Text = "&About";
             this.aboutToolStripMenuItem.Click += new System.EventHandler(this.aboutToolStripMenuItem_Click);
             // 
-            // eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem
+            // eAX0x0000001DIntelAMXTileInformationToolStripMenuItem
             // 
-            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem.Name = "eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem";
-            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem.Size = new System.Drawing.Size(668, 22);
-            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem.Text = "EAX=0x0000000F, ECX=0x00000000: RDT-M (QoS monitoring) enumeration, ECX=0x0000000" +
-    "0 - resources: 0=main";
-            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECX0ToolStripMenuItem_Click);
+            this.eAX0x0000001DIntelAMXTileInformationToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.eAX0x0000001DEAX0x00000000IntelAMXTileInformationToolStripMenuItem,
+            this.eAX0x0000001DEAX0x00000001IntelAMXTileInformationpallett1ToolStripMenuItem,
+            this.eAX0x0000001DEAX0x00000002IntelAMXTileInformationpalett2ToolStripMenuItem});
+            this.eAX0x0000001DIntelAMXTileInformationToolStripMenuItem.Name = "eAX0x0000001DIntelAMXTileInformationToolStripMenuItem";
+            this.eAX0x0000001DIntelAMXTileInformationToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
+            this.eAX0x0000001DIntelAMXTileInformationToolStripMenuItem.Text = "EAX=0x0000001D: Intel AMX Tile Information";
             // 
-            // eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem
+            // eAX0x0000001DEAX0x00000000IntelAMXTileInformationToolStripMenuItem
             // 
-            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem.Name = "eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem";
-            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem.Size = new System.Drawing.Size(668, 22);
-            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem.Text = "EAX=0x0000000F, ECX=0x00000001..n: RDT-M (QoS monitoring) enumeration, ECX=0x0000" +
-    "0001..n - 1=L3";
-            this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000000F_RDTMQoSMonitoringEnumerationECXNToolStripMenuItem_Click);
+            this.eAX0x0000001DEAX0x00000000IntelAMXTileInformationToolStripMenuItem.Name = "eAX0x0000001DEAX0x00000000IntelAMXTileInformationToolStripMenuItem";
+            this.eAX0x0000001DEAX0x00000000IntelAMXTileInformationToolStripMenuItem.Size = new System.Drawing.Size(462, 22);
+            this.eAX0x0000001DEAX0x00000000IntelAMXTileInformationToolStripMenuItem.Text = "EAX=0x0000001D, EAX=0x00000000: Intel AMX Tile Information - (main)";
+            this.eAX0x0000001DEAX0x00000000IntelAMXTileInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x1DIntelAMXTileInformationToolStripMenuItem_Click);
             // 
-            // eAX0x00000012SGXResourcesToolStripMenuItem
+            // eAX0x0000001DEAX0x00000001IntelAMXTileInformationpallett1ToolStripMenuItem
             // 
-            this.eAX0x00000012SGXResourcesToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem,
-            this.eAX0x00000012SGXSECSToolStripMenuItem,
-            this.eAX0x00000012SGXEPCToolStripMenuItem});
-            this.eAX0x00000012SGXResourcesToolStripMenuItem.Name = "eAX0x00000012SGXResourcesToolStripMenuItem";
-            this.eAX0x00000012SGXResourcesToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
-            this.eAX0x00000012SGXResourcesToolStripMenuItem.Text = "EAX=0x00000012: SGX Resources";
+            this.eAX0x0000001DEAX0x00000001IntelAMXTileInformationpallett1ToolStripMenuItem.Name = "eAX0x0000001DEAX0x00000001IntelAMXTileInformationpallett1ToolStripMenuItem";
+            this.eAX0x0000001DEAX0x00000001IntelAMXTileInformationpallett1ToolStripMenuItem.Size = new System.Drawing.Size(462, 22);
+            this.eAX0x0000001DEAX0x00000001IntelAMXTileInformationpallett1ToolStripMenuItem.Text = "EAX=0x0000001D, EAX=0x00000001: Intel AMX Tile Information - (palett 1)";
+            this.eAX0x0000001DEAX0x00000001IntelAMXTileInformationpallett1ToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000001DEAX0x00000001IntelAMXTileInformationpallett1ToolStripMenuItem_Click);
             // 
-            // eAX0x00000012SGXCapabilitiesToolStripMenuItem
+            // eAX0x0000001DEAX0x00000002IntelAMXTileInformationpalett2ToolStripMenuItem
             // 
-            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem.Name = "eAX0x00000012SGXCapabilitiesToolStripMenuItem";
-            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem.Size = new System.Drawing.Size(423, 22);
-            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem.Text = "EAX=0x00000012, ECX=0x00000000: SGX Resources (0=capabilities)";
-            this.eAX0x00000012SGXCapabilitiesToolStripMenuItem.Click += new System.EventHandler(this.eAX0x12SGXCapabilitiesToolStripMenuItem_Click);
+            this.eAX0x0000001DEAX0x00000002IntelAMXTileInformationpalett2ToolStripMenuItem.Name = "eAX0x0000001DEAX0x00000002IntelAMXTileInformationpalett2ToolStripMenuItem";
+            this.eAX0x0000001DEAX0x00000002IntelAMXTileInformationpalett2ToolStripMenuItem.Size = new System.Drawing.Size(462, 22);
+            this.eAX0x0000001DEAX0x00000002IntelAMXTileInformationpalett2ToolStripMenuItem.Text = "EAX=0x0000001D, EAX=0x00000002: Intel AMX Tile Information - (palett 2)";
+            this.eAX0x0000001DEAX0x00000002IntelAMXTileInformationpalett2ToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000001DEAX0x00000002IntelAMXTileInformationpalett2ToolStripMenuItem_Click);
             // 
-            // eAX0x00000012SGXSECSToolStripMenuItem
+            // toolStripMenuItem1
             // 
-            this.eAX0x00000012SGXSECSToolStripMenuItem.Name = "eAX0x00000012SGXSECSToolStripMenuItem";
-            this.eAX0x00000012SGXSECSToolStripMenuItem.Size = new System.Drawing.Size(423, 22);
-            this.eAX0x00000012SGXSECSToolStripMenuItem.Text = "EAX=0x00000012, ECX=0x00000001: SGX Resources (1=SECS)";
-            this.eAX0x00000012SGXSECSToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000012SGXSECSToolStripMenuItem_Click);
+            this.toolStripMenuItem1.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.eAX0x00000027EAX0AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem,
+            this.eAX0x00000027ECX0x00000001nAsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem});
+            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(439, 22);
+            this.toolStripMenuItem1.Text = "EAX=0x00000027: Asymmetric RDT-M (QoS monitoring) enumeration";
             // 
-            // eAX0x00000012SGXEPCToolStripMenuItem
+            // eAX0x00000027EAX0AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem
             // 
-            this.eAX0x00000012SGXEPCToolStripMenuItem.Name = "eAX0x00000012SGXEPCToolStripMenuItem";
-            this.eAX0x00000012SGXEPCToolStripMenuItem.Size = new System.Drawing.Size(423, 22);
-            this.eAX0x00000012SGXEPCToolStripMenuItem.Text = "EAX=0x00000012, ECX=0x00000002..n: SGX Resources (2...n=EPC)";
-            this.eAX0x00000012SGXEPCToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000012SGXEPCToolStripMenuItem_Click);
+            this.eAX0x00000027EAX0AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Name = "eAX0x00000027EAX0AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem";
+            this.eAX0x00000027EAX0AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Size = new System.Drawing.Size(579, 22);
+            this.eAX0x00000027EAX0AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Text = "EAX=0x00000027, ECX=0x00000000: Asymmetric RDT-M (QoS monitoring) enumeration - (" +
+    "main)";
+            this.eAX0x00000027EAX0AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000027AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem_Click);
             // 
-            // eAX0x00000014ProcessorTraceToolStripMenuItem
+            // eAX0x00000027ECX0x00000001nAsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem
             // 
-            this.eAX0x00000014ProcessorTraceToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem,
-            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem});
-            this.eAX0x00000014ProcessorTraceToolStripMenuItem.Name = "eAX0x00000014ProcessorTraceToolStripMenuItem";
-            this.eAX0x00000014ProcessorTraceToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
-            this.eAX0x00000014ProcessorTraceToolStripMenuItem.Text = "EAX=0x00000014: Processor Trace";
-            // 
-            // eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem
-            // 
-            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem.Name = "eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem";
-            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem.Size = new System.Drawing.Size(631, 22);
-            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem.Text = "EAX=0x00000014, ECX=0x00000000: Processor Trace feature bits in EBX and ECX";
-            this.eAX0x00000014ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem.Click += new System.EventHandler(this.eAX0x14ECX0x0ProcessorTraceFeatureBitsInEBXAndECXToolStripMenuItem_Click);
-            // 
-            // eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem
-            // 
-            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem.Name = "eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStr" +
-    "ipMenuItem";
-            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem.Size = new System.Drawing.Size(631, 22);
-            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem.Text = "EAX=0x00000014, ECX=0x00000001..n: Processor Trace packet generation information " +
-    "in EAX, EBX and ECX";
-            this.eAX0x00000014ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem.Click += new System.EventHandler(this.eAX0x14ECX0x1ProcessorTracePacketGenerationInformationInEAXEBXAndECXToolStripMenuItem_Click);
-            // 
-            // eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem
-            // 
-            this.eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem,
-            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem,
-            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem,
-            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem});
-            this.eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem.Name = "eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem";
-            this.eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
-            this.eAX0x00000017SoCVendorAttributeEnumerationToolStripMenuItem.Text = "EAX=0x00000017: SoC Vendor Attribute Enumeration";
-            // 
-            // eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem
-            // 
-            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem.Name = "eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem";
-            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem.Size = new System.Drawing.Size(531, 22);
-            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem.Text = "EAX=0x00000017, ECX=0x00000000: SoC Vendor Attribute Enumeration - (main)";
-            this.eAX0x00000017ECX0SoCVendorAttributeEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x17SoCVendorAttributeEnumerationToolStripMenuItem_Click);
-            // 
-            // eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem
-            // 
-            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem.Name = "eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem";
-            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem.Size = new System.Drawing.Size(531, 22);
-            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem.Text = "EAX=0x00000017, ECX=0x00000001: SoC Vendor Attribute Enumeration - (output 1 of 3" +
-    ")";
-            this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000017ECX1SoCVendorAttributeEnumerationToolStripMenuItem_Click);
-            // 
-            // eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem
-            // 
-            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem.Name = "eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem";
-            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem.Size = new System.Drawing.Size(531, 22);
-            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem.Text = "EAX=0x00000017, ECX=0x00000002: SoC Vendor Attribute Enumeration - (output 2 of 3" +
-    ")";
-            this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000017ECX2SoCVendorAttributeEnumerationToolStripMenuItem_Click);
-            // 
-            // eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem
-            // 
-            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem.Name = "eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem";
-            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem.Size = new System.Drawing.Size(531, 22);
-            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem.Text = "EAX=0x00000017, ECX=0x00000003: SoC Vendor Attribute Enumeration - (output 3 of 3" +
-    ")";
-            this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000017ECX3SoCVendorAttributeEnumerationToolStripMenuItem_Click);
-            // 
-            // eAX0x0000001BPCONFIGInformationToolStripMenuItem
-            // 
-            this.eAX0x0000001BPCONFIGInformationToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem,
-            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem});
-            this.eAX0x0000001BPCONFIGInformationToolStripMenuItem.Name = "eAX0x0000001BPCONFIGInformationToolStripMenuItem";
-            this.eAX0x0000001BPCONFIGInformationToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
-            this.eAX0x0000001BPCONFIGInformationToolStripMenuItem.Text = "EAX=0x0000001B: PCONFIG Information";
-            // 
-            // eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem
-            // 
-            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem.Name = "eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem";
-            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem.Size = new System.Drawing.Size(437, 22);
-            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem.Text = "EAX=0x0000001B, ECX=0x00000000: PCONFIG Information";
-            this.eAX0x0000001BECX0PCONFIGInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000001BPCONFIGInformationToolStripMenuItem_Click);
-            // 
-            // eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem
-            // 
-            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem.Name = "eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem";
-            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem.Size = new System.Drawing.Size(437, 22);
-            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem.Text = "EAX=0x0000001B, ECX=0x00000001: PCONFIG Information - Target ID";
-            this.eAX0x0000001BECX1PCONFIGTargetIdInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x0000001BPCONFIGTargetIdInformationToolStripMenuItem_Click);
-            // 
-            // eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem
-            // 
-            this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem,
-            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem,
-            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem,
-            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem,
-            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem,
-            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem});
-            this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
-            this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
-            this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023: Architectural perf mon extended information";
-            // 
-            // eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem
-            // 
-            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
-            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
-            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000000: Architectural perf mon extended information - (su" +
-    "b 0)";
-            this.eAX0x00000023ECX0ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
-            // 
-            // eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem
-            // 
-            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
-            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
-            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000001: Architectural perf mon extended information - (su" +
-    "b 1)";
-            this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ECX1ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
-            // 
-            // eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem
-            // 
-            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
-            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
-            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000002: Architectural perf mon extended information - (su" +
-    "b 2)";
-            this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ECX2ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
-            // 
-            // eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem
-            // 
-            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
-            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
-            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000003: Architectural perf mon extended information - (su" +
-    "b 3)";
-            this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ECX3ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
-            // 
-            // eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem
-            // 
-            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
-            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
-            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000004: Architectural perf mon extended information - (su" +
-    "b 4)";
-            this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ECX4ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
-            // 
-            // eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem
-            // 
-            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Name = "eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem";
-            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Size = new System.Drawing.Size(546, 22);
-            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Text = "EAX=0x00000023, ECX=0x00000005: Architectural perf mon extended information - (su" +
-    "b 5)";
-            this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000023ECX5ArchitecturalPerfMonExtendedInformationToolStripMenuItem_Click);
-            // 
-            // eAX0x00000024AVX10ToolStripMenuItem
-            // 
-            this.eAX0x00000024AVX10ToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem,
-            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem});
-            this.eAX0x00000024AVX10ToolStripMenuItem.Name = "eAX0x00000024AVX10ToolStripMenuItem";
-            this.eAX0x00000024AVX10ToolStripMenuItem.Size = new System.Drawing.Size(439, 22);
-            this.eAX0x00000024AVX10ToolStripMenuItem.Text = "EAX=0x00000024: AVX10";
-            // 
-            // eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem
-            // 
-            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem.Name = "eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem";
-            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem.Size = new System.Drawing.Size(412, 22);
-            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem.Text = "EAX=0x00000024, ECX=0x00000000: AVX10 Converged Vector ISA";
-            this.eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem.Click += new System.EventHandler(this.eAX0x24ECX0x0AVX10ConvergedVectorISAToolStripMenuItem_Click);
-            // 
-            // eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem
-            // 
-            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem.Name = "eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem";
-            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem.Size = new System.Drawing.Size(412, 22);
-            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem.Text = "EAX=0x00000024, ECX=0x00000001..n: Discrete AVX10 Features";
-            this.eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem.Click += new System.EventHandler(this.eAX0x24ECX0xNDiscreteAVX10FeaturesToolStripMenuItem_Click);
+            this.eAX0x00000027ECX0x00000001nAsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Name = "eAX0x00000027ECX0x00000001nAsymmetricRDTMQoSMonitoringEnumerationToolStripMenuIte" +
+    "m";
+            this.eAX0x00000027ECX0x00000001nAsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Size = new System.Drawing.Size(579, 22);
+            this.eAX0x00000027ECX0x00000001nAsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Text = "EAX=0x00000027, ECX=0x00000001..n: Asymmetric RDT-M (QoS monitoring) enumeration " +
+    "- (L3)";
+            this.eAX0x00000027ECX0x00000001nAsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem.Click += new System.EventHandler(this.eAX0x00000027ECX0x00000001nAsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem_Click);
             // 
             // FormCPUS
             // 
@@ -4129,7 +4177,6 @@
         private System.Windows.Forms.ToolStripMenuItem eAX0x00000016ProcessorAndBusSpecificationFrequenciesToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem eAX0x00000018TLBHierarchyAndTopologyToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem eAX0x00000019IntelKeyLockerFeaturesToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem eAX0x0000001DIntelAMXTileInformationToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem eAX0x0000001EIntelAMXTileMultiplierTMULInformationToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem eAX0x00000021ReservedForTDXEnumerationToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem hypervisorLeavesMS0x40000000_0x4000000FToolStripMenuItem;
@@ -4174,7 +4221,6 @@
         private System.Windows.Forms.ToolStripMenuItem eAX0x0000001CLBRInformationToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem eAX0x0000001FTopologyEnumerationInformationToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem eAX0x00000020HRESETInformationToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem eAX0x00000027AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem eAX0x00000028AsymmetricRDTAQoSAllocationEnumerationToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem eAX0x00000029APXInformationToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem eAX0x00005A4ERiseMP6PrankLeafToolStripMenuItem;
@@ -4261,6 +4307,13 @@
         private System.Windows.Forms.ToolStripMenuItem eAX0x00000024AVX10ToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem eAX0x00000024ECX0x0AVX10ConvergedVectorISAToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem eAX0x00000024ECX0x1DiscreteAVX10FeaturesToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem eAX0x0000001DIntelAMXTileInformationToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem eAX0x0000001DEAX0x00000000IntelAMXTileInformationToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem eAX0x0000001DEAX0x00000001IntelAMXTileInformationpallett1ToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem eAX0x0000001DEAX0x00000002IntelAMXTileInformationpalett2ToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem toolStripMenuItem1;
+        private System.Windows.Forms.ToolStripMenuItem eAX0x00000027EAX0AsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem eAX0x00000027ECX0x00000001nAsymmetricRDTMQoSMonitoringEnumerationToolStripMenuItem;
     }
 }
 

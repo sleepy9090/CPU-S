@@ -73,7 +73,7 @@
             this.groupBoxEAX00000027.Size = new System.Drawing.Size(776, 291);
             this.groupBoxEAX00000027.TabIndex = 11;
             this.groupBoxEAX00000027.TabStop = false;
-            this.groupBoxEAX00000027.Text = "EAX=0x00000027";
+            this.groupBoxEAX00000027.Text = "EAX=0x00000027, ECX=0x00000000";
             // 
             // groupBoxEAX
             // 
@@ -295,8 +295,8 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.Name = "EAX00000027";
-            this.Text = "EAX=0x00000027 - Asymmetric RDT-M (QoS monitoring) Enumeration - (ECX=0x0 = main)" +
-    "";
+            this.Text = "EAX=0x00000027, ECX=0x00000000: Asymmetric RDT-M (QoS monitoring) Enumeration - (" +
+    "main)";
             this.groupBoxEAX00000027.ResumeLayout(false);
             this.groupBoxEAX.ResumeLayout(false);
             this.groupBoxEAX.PerformLayout();

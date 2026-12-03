@@ -59,16 +59,23 @@
             this.labelEBX = new System.Windows.Forms.Label();
             this.labelECX = new System.Windows.Forms.Label();
             this.labelEDX = new System.Windows.Forms.Label();
+            this.buttonNext = new System.Windows.Forms.Button();
+            this.groupBoxCurrent = new System.Windows.Forms.GroupBox();
+            this.labelCurrentN = new System.Windows.Forms.Label();
+            this.textBoxCurrentN = new System.Windows.Forms.TextBox();
             this.groupBoxEAX00000027.SuspendLayout();
             this.groupBoxEAX.SuspendLayout();
             this.groupBoxEDX.SuspendLayout();
             this.groupBoxECX.SuspendLayout();
             this.groupBoxEBX.SuspendLayout();
             this.groupBoxAll.SuspendLayout();
+            this.groupBoxCurrent.SuspendLayout();
             this.SuspendLayout();
             // 
             // groupBoxEAX00000027
             // 
+            this.groupBoxEAX00000027.Controls.Add(this.buttonNext);
+            this.groupBoxEAX00000027.Controls.Add(this.groupBoxCurrent);
             this.groupBoxEAX00000027.Controls.Add(this.groupBoxEAX);
             this.groupBoxEAX00000027.Controls.Add(this.groupBoxEDX);
             this.groupBoxEAX00000027.Controls.Add(this.groupBoxECX);
@@ -76,10 +83,10 @@
             this.groupBoxEAX00000027.Controls.Add(this.groupBoxAll);
             this.groupBoxEAX00000027.Location = new System.Drawing.Point(12, 12);
             this.groupBoxEAX00000027.Name = "groupBoxEAX00000027";
-            this.groupBoxEAX00000027.Size = new System.Drawing.Size(776, 426);
+            this.groupBoxEAX00000027.Size = new System.Drawing.Size(776, 407);
             this.groupBoxEAX00000027.TabIndex = 12;
             this.groupBoxEAX00000027.TabStop = false;
-            this.groupBoxEAX00000027.Text = "EAX=0x00000027";
+            this.groupBoxEAX00000027.Text = "EAX=0x00000027, ECX=0x00000001..n";
             // 
             // groupBoxEAX
             // 
@@ -353,16 +360,53 @@
             this.labelEDX.TabIndex = 9;
             this.labelEDX.Text = "EDX:";
             // 
+            // buttonNext
+            // 
+            this.buttonNext.Location = new System.Drawing.Point(24, 221);
+            this.buttonNext.Name = "buttonNext";
+            this.buttonNext.Size = new System.Drawing.Size(75, 23);
+            this.buttonNext.TabIndex = 62;
+            this.buttonNext.Text = "&Next";
+            this.buttonNext.UseVisualStyleBackColor = true;
+            this.buttonNext.Click += new System.EventHandler(this.buttonNext_Click);
+            // 
+            // groupBoxCurrent
+            // 
+            this.groupBoxCurrent.Controls.Add(this.labelCurrentN);
+            this.groupBoxCurrent.Controls.Add(this.textBoxCurrentN);
+            this.groupBoxCurrent.Location = new System.Drawing.Point(6, 160);
+            this.groupBoxCurrent.Name = "groupBoxCurrent";
+            this.groupBoxCurrent.Size = new System.Drawing.Size(93, 54);
+            this.groupBoxCurrent.TabIndex = 61;
+            this.groupBoxCurrent.TabStop = false;
+            this.groupBoxCurrent.Text = "Current";
+            // 
+            // labelCurrentN
+            // 
+            this.labelCurrentN.AutoSize = true;
+            this.labelCurrentN.Location = new System.Drawing.Point(6, 22);
+            this.labelCurrentN.Name = "labelCurrentN";
+            this.labelCurrentN.Size = new System.Drawing.Size(21, 13);
+            this.labelCurrentN.TabIndex = 1;
+            this.labelCurrentN.Text = "N=";
+            // 
+            // textBoxCurrentN
+            // 
+            this.textBoxCurrentN.Location = new System.Drawing.Point(30, 19);
+            this.textBoxCurrentN.Name = "textBoxCurrentN";
+            this.textBoxCurrentN.Size = new System.Drawing.Size(50, 20);
+            this.textBoxCurrentN.TabIndex = 0;
+            // 
             // EAX00000027ECXN
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(800, 431);
             this.Controls.Add(this.groupBoxEAX00000027);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "EAX00000027ECXN";
-            this.Text = "EAX=0x00000027 - Asymmetric RDT-M (QoS monitoring) Enumeration - ECX=0x1 to n = (" +
-    "L3)";
+            this.Text = "EAX=0x00000027, ECX=0x00000001..n: Asymmetric RDT-M (QoS monitoring) Enumeration " +
+    "- (L3)";
             this.groupBoxEAX00000027.ResumeLayout(false);
             this.groupBoxEAX.ResumeLayout(false);
             this.groupBoxEAX.PerformLayout();
@@ -374,6 +418,8 @@
             this.groupBoxEBX.PerformLayout();
             this.groupBoxAll.ResumeLayout(false);
             this.groupBoxAll.PerformLayout();
+            this.groupBoxCurrent.ResumeLayout(false);
+            this.groupBoxCurrent.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -410,5 +456,9 @@
         private System.Windows.Forms.CheckBox checkBoxEDX2_L3LocalExternalBandwidthMonitoring;
         private System.Windows.Forms.CheckBox checkBoxEDX1_L3TotalExternalBandwidthMonitoring;
         private System.Windows.Forms.CheckBox checkBoxEDX0_L3OccupancyMonitoring;
+        private System.Windows.Forms.Button buttonNext;
+        private System.Windows.Forms.GroupBox groupBoxCurrent;
+        private System.Windows.Forms.Label labelCurrentN;
+        private System.Windows.Forms.TextBox textBoxCurrentN;
     }
 }

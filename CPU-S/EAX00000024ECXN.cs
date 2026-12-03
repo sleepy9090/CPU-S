@@ -5,6 +5,7 @@
     Date           10/25/2026
     Author         Shawn M. Crawford [sleepy]
 */
+using System;
 using System.Windows.Forms;
 
 namespace CPU_S
@@ -13,10 +14,13 @@ namespace CPU_S
     {
 
         private CPUHelper cpuHelper;
+        private int currentSubLeafIndex;
 
         public EAX00000024ECXN(int subLeafIndex)
         {
             InitializeComponent();
+            currentSubLeafIndex = subLeafIndex;
+            textBoxCurrentN.Text = subLeafIndex.ToString();
 
             cpuHelper = new CPUHelper();
 
@@ -38,6 +42,21 @@ namespace CPU_S
             textBoxEDX.Text = cpuHelper.GetEAX00000024ECXNEDXX(subLeafIndex);
 
             #endregion
+        }
+
+        private void buttonNext_Click(object sender, EventArgs e)
+        {
+            currentSubLeafIndex++;
+            // determined by eax=0x00000024, ecx=0x00000000, eax[31:0]
+            //if (currentSubLeafIndex > cpuHelper.)
+            //{
+            EAX00000024ECXN nextForm = new EAX00000024ECXN(currentSubLeafIndex);
+            nextForm.ShowDialog();
+            //}
+            //else
+            //{
+            //    MessageBox.Show("No more sub-leaves available.", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            //}
         }
     }
 }
